@@ -6,7 +6,7 @@ Estudo para ser AI Engineer e busco estágio em 2027.
 ### Projetos
 
 - **[Preço Justo Amazônia](https://github.com/lucasrteixeira-dev/pre-o-justo-amazonia)**: calculadora web com testes · [abrir o site](https://lucasrteixeira-dev.github.io/pre-o-justo-amazonia/)
-- **[Copiloto de IA para e-mails](https://github.com/lucasrteixeira-dev/copiloto-emails-ia)**: automação com Make.com e Gemini
+- **[Copiloto de IA para e-mails](https://github.com/lucasrteixeira-dev/copiloto-emails-ia)**: protótipo, em correção
 - **[Inspeção de qualidade de peças](https://github.com/lucasrteixeira-dev/automacao-pecas-python)**: Python
 
 ### Tecnologias
