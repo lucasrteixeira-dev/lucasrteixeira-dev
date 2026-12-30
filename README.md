@@ -11,6 +11,6 @@ Estudo para ser AI Engineer e busco estágio em 2027.
 
 ### Tecnologias
 
-Python · SQL · HTML · CSS · JavaScript · Git · Make.com · OutSystems
+Python · SQL · HTML · CSS · JavaScript · Git ·
 
 [LinkedIn](https://www.linkedin.com/in/lucasrteixeira/)
